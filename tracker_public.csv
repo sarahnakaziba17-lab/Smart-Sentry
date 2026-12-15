@@ -1,0 +1,183 @@
+Gap No.,Problem,Root Cause,Root cause category,Action,Down time (Mins)
+1,Frozen Filler HMI,Excess glitch files,Machine,Rebooted the machine,26
+2,Gripper lifted up onrobot 2LK,Worn out guide carriage bearing,Machine,Adjusted the pressure part elastc and tighten it firmly,18
+3,Damaged sheilding plate,Misaligned shieling plate units,Material,Straightened the damaged shielding plate units,26
+4,Emergency stop internal circuit ,Emergency stop push button activation,Machine,"Deactivated all emergency field push buttons, resetted all the doors ",35
+5,Fatal fault feedback circuit safety exhaust valve ,Wear and tear,Machine,"Resetting all the machine doors, Acknowledging faults,and resumed production",25
+6,Poor closure apllication,Too much torque settings,Measurement,Adjusted ans tightened for misaligned / torque out of range heads,20
+7,Poor bottle handling,Worn-out plastic plates,Machine,Replaced the worn grippers,28
+8,Heater malfunction,Sooty sensor,Machine,Cleaned the sensor with labeller cleaning solution.,20
+9,Wornout capper spikes,worn out plastic plates for the metallic grippers,Machine,Replaced the worn out spikes,93
+10,Poor bottle transfer,Wornout plastic grippers,Machine,Replaced the worn grippers,153
+11,Pack gripper lifted out on robot 2LK,Poor quality shrink,Material,Changed the batch of the shrink,25
+12,Base cooling out of range,Thermocouple age,Measurement,Replaced with another Thermocouple sensor temporarily of different make and resumed production.,127
+13,Malf valve 55,Electronic failure,Machine,Replaced the pneumatic valve module soleniod coil channel 3 for valve 55 and resumed production,34
+14,Poor handling,Wornout plastic grippers,Machine,Replaced the worn grippers,17
+15,TRON BELT,Broken metalic wire at the joint of the conveyor,Material,Replaced the torn conveyor belt,36
+16,Broken mandril compression spring,impact from poorly fitted preforms on the mandril,Measurement,Replaced the broken spring ,15
+17,Poor bottle handling,Wornout plastic grippers,Machine,Replaced the worn grippers,21
+18,Poor bottle handling,Worn-out plastic plates for the metallic grippers.,Measurement,Replaced the broken plastic grippers.,54
+19,Stuck stretching shaft no 13,worn out stretching bearings and seals.,Measurement,Cleaned and lubricated the shaft,26
+20,Poor bottle transfer,Poor material quality,Material,Adjusted the vacuum cap to vent off more vacuum to cater for the poor labels,59
+21,Poor bottle handling,Worn-out plastic plates for the metallic grippers.,Measurement,Replaced the broken plastic grippers.,180
+22,Drive control system equipment fault,Loose profinent cable plug,Machine,"Rebooted machine, fastened proinet cables and resumed production",24
+23,Poor bottle handling,Worn-out plastic plates for the metallic grippers.,Measurement,Replaced the broken plastic grippers.,53
+24,Poor bottle handling,Worn-out plastic plates for the metallic grippers.,Measurement,Replaced the broken plastic grippers.,75
+25,Stretch drive system error,worn out stretching drive linear bearings ,Measurement,Cleaned and lubricated the shaft,128
+26,Error safety hardware malf,Electronic failure in IO module.,Machine,Identified the IO module and restart the PLC,50
+27,Wornout closure transfer vacuum belt,Worn-out smart check closure transfer belt,Machine,cut of the torn and loose part of the conveyor belt,30
+28,Stretch drive system error,worn out stretching drive linear bearings ,Measurement,Cleaned and lubricated the shaft,741
+29,Lack of dearator water,Wornout spring,Machine,Replaced the spring,409
+30,GRS emergency stop,Uncapped containers,Machine,Fixed pushers to the right position,45
+31,Mould no.23 not locking,Indquate fastening,Method,Set the station on the cam,74
+32,Frozen screen,Excess glitch files,Machine,Rebooted the HMI and resumed production.,26
+33,Poor bottle handling,Worn-out plastic plates for the metallic grippers.,Measurement,Replaced the broken plastic grippers.,254
+34,Capper servo gear failure,Worn out plastic grippers and plastic plates for the metallic grippers.,Machine,Replaced the broken spur wheel,144
+35,Stretch drive system error,worn out stretching drive linear bearings ,Measurement,Cleaned and lubricated the shaft,300
+36,Back up table sensor malf,Electronic failure.,Machine,unplug power cable and plug it back. and replaced sensor,38
+37,light barrier pallet magazine MALF,Poorly sorted  and arranged pallets.,Measurement,Resetted the PNOZ safety module,75
+38,Cooling water level at riedel chiller low,Open by-pass return valve to the redundant chiller,Method,Close the by pass return valve and top up cooling water,49
+39,MOULD STATION 06 NOT CLOSING,Foreign material in the preforms.,Method,Cleared the mould of obstacles ,10
+40,Bottles falling at the filler discharge.,Worn-out mouth piece flat packings.,Material,Replaced the worn out mouth piece flat packings with new ones.,309
+41,Frozen HMI screen,Presence of bugs and glitches in the software,Machine,Rebooted the HMI and resumed production.,17
+42,Misaligned sensor,Due to vibration of the machine.,Machine,Aligned sensor and tightening loose screws,16
+43,"EMERGENCY STOP CIRCUIT INTERNAL,",Malfunctioning safety Pilz relay ,Machine,Resetted the pilz module and cleared the fault.,17
+44,Safety Circuit Control Voltage Alarm,Malfunctioning safety Pilz relay ,Machine,Resetted the pilz module and cleared the fault.,30
+45,Falling bottltes at filler discharge conveyor,Blocked pressure vents ,Method,unblocked the mould base vents,65
+46,Fauty valve,Faulty pneumatic valve Module soleniod coil.,Machine,Replaced the pneumatic valve module soleniod coil channel 3 for valve 125,34
+47,Pallet magazine malfunction,Bad pallet,Material,"Resetting the safety modules,safety barrier and the machine doors",35
+48,stretch drive error station 23,Faulty linear drive stator.,Machine,Replaced the linear drive stator,459
+49,Poor Label transfer,worn out edge inserts.,Machine,Replace worn out edge inserts .,26
+50,Bottles  falling at the filler discharge conveyor.,Blocked pressure vents ,Method,unblocked the mould base vents,53
+51,Torn preform belt conveyor,Broken jointing wire.,Machine,Fixed the conveyor by replacing the torn belt.,189
+52,Damaged sensor,Sensor physical damage,Man,"Replaced glue wheel temperature sensor with a new one
+Replaced the faulty sensor",409
+53,Broken glue roller belt,Frictional wear and tear due to service time.,Method,Replaced the worn out drive belt.,60
+54,Frozen screen,Presence of bugs and glitches in the software,Machine,Rebooted the HMI and resumed production.,23
+55,Filling valve 121 was making underfills,Faulty pneumatic valve Module soleniod coil.,Machine,Replaced the pneumatic valve module soleniod coil channel 3 for valve 121.,108
+56,Broken colletion conveyor  table,Tear and wear,Machine,Replaced the broken chains,41
+57,Loose Infeed Conveyor,Conveyor elongation.,Machine,Shortened the conveyor and and applied proper tension.,20
+58,Torn preform belt conveyor,Deformed conveyor guard structure.,Machine,Did a repair on the damaged steel belt lacings and reinstalled the belt lacing and guard structure.,319
+59,Gassener HMI frooze,Malfunctioning intravis camera module.,Machine,Looped auxillaryNO contact ready signal optcoupler,307
+60,PALLET IN TRANSIT INFFED,PLC safety program errors.,Machine,Modified plc program by inserting  loops in set/reset  to activate plc hanged program,197
+61,Induction heater failure,Faulty induction Heater  A3 Sensor,Machine,Looped induction temperature sensor A3 to A2 on temperature monitoring transmitter,234
+62,Broken conveyor,Worn out conveyor,Machine,Replace broken segments and damaged bearings.,257
+63,Poor Label transfer,"Worn-out cutting unit, Flap catch",Machine,Fixed the shaft back to its position and swapped sides of the catch.,219
+64,Control voltage alarm,Malfunctioning safety Pilz relay ,Machine,Resetted the pilz module and cleared the fault.,61
+65,Synchronisation error,Worn-out slide bushing.,Machine,"Cleaned off the rough, worn part lubricated and aligned the misaligned side.",20
+66,Stretch drive error station 10,WORN OUT BLOWING BLOCK SEALS,Machine,"REPLACED THE BLOW NOZZLE PIPE WITH A FAIR OLD ONE
+REPLACE THE P1 STAGE VALVE BLOCK WITH A NEW ONE",110
+67,Damaged conveyor,Worn out conveyor,Machine,Replace broken segments and damaged bearings.,43
+68,Malf gasner dynasort,SAGGING DRIVE CHAIN,Measurement,Tensioned the sagging chain.,27
+69,kister heating tunnel failure,Internal damage/ electronic failure.,Machine,Isolate damaged semi conductor relay and loop the signal from electronic circuit breaker to the PLC to reset the alarm,198
+70,Dearator water missing ,vibration due to pressure,Method,Fully openned the manual valves and locked them in open position,83
+71,Malf filling valves,Faulty pneumatic valve Module soleniod coils.,Machine,Replaced the pneumatic valve module soleniod coil channel  for the  valve.,552
+72,Stretch drive error on stsuion 10,WORN OUT BLOWING BLOCK SEALS,Machine,REPLACED THE BLOW NOZZLE PIPE WITH A FAIR OLD ONE,70
+73,Error drive system product transfer,Damaged preforms.,Material,"Removed the preforms , rebooted and reset the machine",40
+74,"Discharge table back up sensor malf, Filler",Moisture ingress ,Machine,Replaced the backlog table sensor,82
+75,Infeed sensor malf,Degradation of the reflective surface.,Machine,Replaced the wornout reflector,71
+76,Pallet centering Alarm,knowledge gap,Man,Put the stack centering in the right position.,55
+77,Faulty blowing nozzle,Mechanical wear and tear.,Machine,Replaced the damaged seal with a new one.,21
+78,"LOW TORQUE APPLICATION, ",Worn Out spikes,Machine,Replaced the worn out spikes,103
+79,Vacuum leakage,OVERDUE SERVICE,Measurement,REPLACED VACUUM HOSE,32
+80,Wornout bearings,Premature failure ,Method,Fixed with new bearings,50
+81,wornout seal valve 108,Worn-out gasket.,Measurement,Replaced the worn out gasket,106
+82,Torn cahin Belt,Worn out belt.,Machine,Replace the torn belt,120
+83,Falling bottles at filler discharge,Worn out return gas seals,Measurement,Replaced the worn out return gas seals,215
+84,Filler communication error,Program logic errors within the PLC.,Machine,Rebooted machine so that it can obtain data link connection. ,199
+85,Loose capper head,Loose capping head.,Machine,Tightened the loose capping head,32
+86,Poor label transfer,Worn out cutter,Machine,Adjusted the cutter .,18
+87,Poor labler transfer,INSUFFICIENT BOTTLE SURFACE WASH,Method,CLEANED THE VACUUM GRIPPER CYLINDER ,98
+88,Misalignment of cartons,poor quality closures.,Material,Operators should monitor the quality of materials they are using to avoid long operational stoppages.,46
+89,Malf valve 107,worn out diaphragm valve pipe ,Machine,Replaced the faulty valves ,66
+90,Malf valve 131,Electronic failure.,Machine,Replaced the solenoid coil for valve 131.,55
+91,Parker miscount,Knowledge gap,Man,Aligned guides,57
+92,worn p1 block station 10,DAMAGED/ BROKEN P1 VALVE BLOCK BUSH.,Measurement,FIXED P1 VALVE BLOCK BY REPLACING WITH NEW ONE,465
+93,worn cutting knives,Worn cutting edge,Machine,Adjusted the cutter ,38
+94,Station 8 not locking,Faulty exhaust block ,Machine,"Replaced the faulty exhaust block     
+Cleaned with diesel and polished with sand paper for free movement of the piston for station 7",684
+95,Damaged bottle seats,Worn out friction linings,Machine,Replace theWorn out friction linings,21
+95,Worn out bearings for gripper pad.,WORN OUT VERTICAL BEARINGS FOR THE GRIPPER PAD.,Machine,GRIPPER WAS HOLD FIRMLY VARTICALY IN ITS RUNNING POSITION,48
+96,Robot arm resseting,Poor quality of shrinkwrap.,Material,Reset the robot arm from the program on the  KUKA pad.,17
+97,"FALLING BOTTLES, FILLER",Broken bottle holder.,Machine,Replaced the broken bottle holder.,29
+98,Robot 2 control system error,Poor quality of shrinkwrap.,Material,Reset the robot arm from the program on the  KUKA pad.,92
+99,Tripping labeler 2 discharge conveyor,Faulty frequency converter drive.,Machine,Replaced a new frequency converter,250
+100,Robot arm 2 failure,Stuck motor brake.,Machine,Reset the robot arm from the  KUKA smart pad.,300
+101,"Jerking conveyor , Palletizer",worn out conveyor.,Machine,Reduced on its length and tensioned the conveyor,25
+102,Poor label transfer,Worn out cutter,Machine,Changed the cutting edges of the cutters.,25
+103,P2 Fluctuations,worn out diaphragm valve seal,Measurement,REPLACED DAMAGED SEAL WITH A NEW ONE,420
+104,Blowmax distributor leakage,Worn out water distributor seals.,Method,temporaly fixed the leakages,71
+105,"Valve Malfunction, filler",Electronic failure.,Machine,Replaced the solenoid coil for valve,33
+106,GRS emergency stop,Uncapped containers,Machine,Fixed pushers to the right position,45
+107,Cooling water level at riedel chiller low,Open by-pass return valve to the redundant chiller,Method,Close the by pass return valve and top up cooling water,49
+108,MOULD STATION 06 NOT CLOSING,Foreign material in the preforms.,Method,Cleared the mould of obstacles ,10
+109,Bottles falling at the filler discharge.,Worn-out mouth piece flat packings.,Material,Replaced the worn out mouth piece flat packings with new ones.,309
+110,Frozen HMI screen,Presence of bugs and glitches in the software,Machine,Rebooted the HMI and resumed production.,17
+111,Misaligned sensor,Due to vibration of the machine.,Machine,Aligned sensor and tightening loose screws,16
+112,"EMERGENCY STOP CIRCUIT INTERNAL,",Malfunctioning safety Pilz relay ,Machine,Resetted the pilz module and cleared the fault.,17
+113,Safety Circuit Control Voltage Alarm,Malfunctioning safety Pilz relay ,Machine,Resetted the pilz module and cleared the fault.,30
+114,Falling bottltes at filler discharge conveyor,Blocked pressure vents ,Method,unblocked the mould base vents,65
+115,Fauty valve,Faulty pneumatic valve Module soleniod coil.,Machine,Replaced the pneumatic valve module soleniod coil channel 3 for valve 125,34
+116,Pallet magazine malfunction,Bad pallet,Material,"Resetting the safety modules,safety barrier and the machine doors",35
+117,stretch drive error station 23,Faulty linear drive stator.,Machine,Replaced the linear drive stator,459
+118,Poor Label transfer,worn out edge inserts.,Machine,Replace worn out edge inserts .,26
+119,Bottles  falling at the filler discharge conveyor.,Blocked pressure vents ,Method,unblocked the mould base vents,53
+120,Torn preform belt conveyor,Broken jointing wire.,Machine,Fixed the conveyor by replacing the torn belt.,189
+121,Damaged sensor,Sensor physical damage,Man,"Replaced glue wheel temperature sensor with a new one
+Replaced the faulty sensor",409
+122,Broken glue roller belt,Frictional wear and tear due to service time.,Method,Replaced the worn out drive belt.,60
+123,Frozen screen,Presence of bugs and glitches in the software,Machine,Rebooted the HMI and resumed production.,23
+124,Filling valve 121 was making underfills,Faulty pneumatic valve Module soleniod coil.,Machine,Replaced the pneumatic valve module soleniod coil channel 3 for valve 121.,108
+125,Broken colletion conveyor  table,Tear and wear,Machine,Replaced the broken chains,41
+126,Loose Infeed Conveyor,Conveyor elongation.,Machine,Shortened the conveyor and and applied proper tension.,20
+127,Torn preform belt conveyor,Deformed conveyor guard structure.,Machine,Did a repair on the damaged steel belt lacings and reinstalled the belt lacing and guard structure.,319
+128,Gassener HMI frooze,Malfunctioning intravis camera module.,Machine,Looped auxillaryNO contact ready signal optcoupler,307
+129,PALLET IN TRANSIT INFFED,PLC safety program errors.,Machine,Modified plc program by inserting  loops in set/reset  to activate plc hanged program,197
+130,Induction heater failure,Faulty induction Heater  A3 Sensor,Machine,Looped induction temperature sensor A3 to A2 on temperature monitoring transmitter,234
+131,Broken conveyor,Worn out conveyor,Machine,Replace broken segments and damaged bearings.,257
+132,Poor Label transfer,"Worn-out cutting unit, Flap catch",Machine,Fixed the shaft back to its position and swapped sides of the catch.,219
+133,Control voltage alarm,Malfunctioning safety Pilz relay ,Machine,Resetted the pilz module and cleared the fault.,61
+134,Synchronisation error,Worn-out slide bushing.,Machine,"Cleaned off the rough, worn part lubricated and aligned the misaligned side.",20
+135,Stretch drive error station 10,WORN OUT BLOWING BLOCK SEALS,Machine,"REPLACED THE BLOW NOZZLE PIPE WITH A FAIR OLD ONE
+REPLACE THE P1 STAGE VALVE BLOCK WITH A NEW ONE",110
+136,Damaged conveyor,Worn out conveyor,Machine,Replace broken segments and damaged bearings.,43
+137,Malf gasner dynasort,SAGGING DRIVE CHAIN,Measurement,Tensioned the sagging chain.,27
+138,kister heating tunnel failure,Internal damage/ electronic failure.,Machine,Isolate damaged semi conductor relay and loop the signal from electronic circuit breaker to the PLC to reset the alarm,198
+139,Dearator water missing ,vibration due to pressure,Method,Fully openned the manual valves and locked them in open position,83
+140,Malf filling valves,Faulty pneumatic valve Module soleniod coils.,Machine,Replaced the pneumatic valve module soleniod coil channel  for the  valve.,552
+141,Stretch drive error on stsuion 10,WORN OUT BLOWING BLOCK SEALS,Machine,REPLACED THE BLOW NOZZLE PIPE WITH A FAIR OLD ONE,70
+142,Error drive system product transfer,Damaged preforms.,Material,"Removed the preforms , rebooted and reset the machine",40
+143,"Discharge table back up sensor malf, Filler",Moisture ingress ,Machine,Replaced the backlog table sensor,82
+144,Infeed sensor malf,Degradation of the reflective surface.,Machine,Replaced the wornout reflector,71
+145,Pallet centering Alarm,knowledge gap,Man,Put the stack centering in the right position.,55
+146,Faulty blowing nozzle,Mechanical wear and tear.,Machine,Replaced the damaged seal with a new one.,21
+147,"LOW TORQUE APPLICATION, ",Worn Out spikes,Machine,Replaced the worn out spikes,103
+148,Vacuum leakage,OVERDUE SERVICE,Measurement,REPLACED VACUUM HOSE,32
+149,Wornout bearings,Premature failure ,Method,Fixed with new bearings,50
+150,wornout seal valve 108,Worn-out gasket.,Measurement,Replaced the worn out gasket,106
+151,Torn cahin Belt,Worn out belt.,Machine,Replace the torn belt,120
+152,Falling bottles at filler discharge,Worn out return gas seals,Measurement,Replaced the worn out return gas seals,215
+153,Filler communication error,Program logic errors within the PLC.,Machine,Rebooted machine so that it can obtain data link connection. ,199
+154,Loose capper head,Loose capping head.,Machine,Tightened the loose capping head,32
+155,Poor label transfer,Worn out cutter,Machine,Adjusted the cutter .,18
+156,Poor labler transfer,INSUFFICIENT BOTTLE SURFACE WASH,Method,CLEANED THE VACUUM GRIPPER CYLINDER ,98
+157,Misalignment of cartons,poor quality closures.,Material,Operators should monitor the quality of materials they are using to avoid long operational stoppages.,46
+158,Malf valve 107,worn out diaphragm valve pipe ,Machine,Replaced the faulty valves ,66
+159,Malf valve 131,Electronic failure.,Machine,Replaced the solenoid coil for valve 131.,55
+160,Parker miscount,Knowledge gap,Man,Aligned guides,57
+161,worn p1 block station 10,DAMAGED/ BROKEN P1 VALVE BLOCK BUSH.,Measurement,FIXED P1 VALVE BLOCK BY REPLACING WITH NEW ONE,465
+162,worn cutting knives,Worn cutting edge,Machine,Adjusted the cutter ,38
+163,Station 8 not locking,Faulty exhaust block ,Machine,"Replaced the faulty exhaust block     
+Cleaned with diesel and polished with sand paper for free movement of the piston for station 7",684
+164,Damaged bottle seats,Worn out friction linings,Machine,Replace theWorn out friction linings,21
+165,Worn out bearings for gripper pad.,WORN OUT VERTICAL BEARINGS FOR THE GRIPPER PAD.,Machine,GRIPPER WAS HOLD FIRMLY VARTICALY IN ITS RUNNING POSITION,48
+166,Robot arm resseting,Poor quality of shrinkwrap.,Material,Reset the robot arm from the program on the  KUKA pad.,17
+167,"FALLING BOTTLES, FILLER",Broken bottle holder.,Machine,Replaced the broken bottle holder.,29
+168,Robot 2 control system error,Poor quality of shrinkwrap.,Material,Reset the robot arm from the program on the  KUKA pad.,92
+169,Tripping labeler 2 discharge conveyor,Faulty frequency converter drive.,Machine,Replaced a new frequency converter,250
+170,Robot arm 2 failure,Stuck motor brake.,Machine,Reset the robot arm from the  KUKA smart pad.,300
+171,"Jerking conveyor , Palletizer",worn out conveyor.,Machine,Reduced on its length and tensioned the conveyor,25
+172,Poor label transfer,Worn out cutter,Machine,Changed the cutting edges of the cutters.,25
+173,P2 Fluctuations,worn out diaphragm valve seal,Measurement,REPLACED DAMAGED SEAL WITH A NEW ONE,420
+174,Blowmax distributor leakage,Worn out water distributor seals.,Method,temporaly fixed the leakages,71
+175,"Valve Malfunction, filler",Electronic failure.,Machine,Replaced the solenoid coil for valve,33
